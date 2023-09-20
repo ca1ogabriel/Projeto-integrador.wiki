@@ -1,7 +1,7 @@
 # 1. Introdução
 ## 1.1 Propósito
 
-Este documento tem como objetivo entregar um software de vendas de aparelhos eletrônicos.
+Este documento tem como objetivo entregar um software de vendas de aparelhos eletrônicos chamado Unboxing.
 ## 1.2 Escopo
 Este projeto tem como finalidade proporcionar aos usuários a compra e venda de produtos eletrônicos, tanto como, usados como produtos novos.
 A equipe busca uma solução em software para fornecer um sistema de compra e venda de produtos, sendo que, deve possuir como características fundamentais a confiabilidade.
