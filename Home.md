@@ -1,6 +1,6 @@
 # Projeto Integrador
 
-O Projeto é um aplicativo de vendas de produtos eletrônicos (celulares, notebooks, desktops, smartwatch) usados, com preços menores, para que se torne acessível a tecnologia a todos, esse projeto é para a disciplina de projeto integrador.
+O Projeto é um aplicativo de vendas de produtos eletrônicos (celulares, notebooks, desktops, smartwatch) usados e por isso com preços menores, para que se torne acessível a tecnologia a todos.
 
 # Equipe
 
