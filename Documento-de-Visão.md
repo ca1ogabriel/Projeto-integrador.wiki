@@ -21,6 +21,16 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | cujo impacto é | A dificuldade na compra e venda desses produtos |
 | e uma boa solução seria | Um sistema para a compra e venda desses produtos eletrônicos. |
 
+## 2.2 Descrição dos casos de Uso
+| Casos de uso | Descrição |
+| --- | --- |
+| UC01 - Favoritar Produtos | Favoritar um ou vários produtos para comprar depois |
+| UC02 - Hístorico de produtos | Vê os produtos que foram visualizados e comprados |
+| UC03 - Dados pessoais | Consultar/ editar os meus dados pessoais |
+| UC04 - Loja | Anunciar, vender produtos usados ou novos e visualizar os produtos que foram vendidos |
+| UC05 - Perfil | Visualizar e editar os dados, imagem do perfil |
+| UC06 - Configurações | Configurar em geral o software |
+
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-12af4c9c-7fff-e740-07f9-a9366968007e"><h2 dir="ltr" style="line-height:1.2;margin-top:10pt;margin-bottom:6pt;"><span style="font-size:16pt;font-family:apple;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2.3 Instrução de posição do produto</span></h2><div dir="ltr" style="margin-left:-1.4pt;" align="left">
